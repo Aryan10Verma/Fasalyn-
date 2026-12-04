@@ -1,0 +1,9 @@
+{
+  "name": "vcoderzz-fasalyn",
+  "version": "1.0.0",
+  "description": "Precision farming website: yield forecast, crop advisor, field check, backed by the team's trained models",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "setup": "node setup.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
