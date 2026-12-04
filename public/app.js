@@ -627,8 +627,7 @@ PAGES.models = async () => {
     <h2>API</h2><p>Run <code>node server.js</code>. Without the server, this page runs the same engine in the browser.</p>
     <div class="scroll"><table>
       ${[['GET', '/api/yield', 'state, district, crop, year, rain?, temp?'], ['GET', '/api/backtest', 'state, district, crop'], ['GET', '/api/sensitivity', 'state, district, crop'], ['POST', '/api/recommend', 'state, district, season, weight, prices'], ['POST', '/api/cropland', 'season + 6 spectral values'], ['GET', '/api/ndvi', 'state, district'], ['GET', '/api/weather', 'state, district'], ['GET', '/api/district', 'state, district'], ['POST', '/api/soil', 'paired enzyme assays, pH, dates, storage, control'], ['GET', '/api/soilRules', 'rule table, advice, examples'], ['POST', '/api/sensorIngest', 'deviceId, n, p, k, ph, ec, moisture, temp, takenAt? (x-sensor-token)'], ['GET', '/api/sensorReadings', 'deviceId? state, district'], ['POST', '/api/chat', 'lang (en, hi, ta), messages, context. Key stays on the server'], ['GET', '/models/leaf-0.onnx, leaf-1.onnx', 'leaf model in two parts, runs in the browser (photo stays on the device)']].map(r => `<tr><td>${r[0]}</td><td style="text-align:left"><code>${r[1]}</code></td><td style="text-align:left;white-space:normal">${r[2]}</td></tr>`).join('')}
-    </table></div>
-    <h2>Team</h2><p>VcoderZz: Aryan Verma, Aaryan Arora, Lohitha Deepti.</p>`);
+    </table></div>`);
   const G = [['Yield, avg miss kg/ha', M.yield.mae, M.yield.baselineMae, true], ['Main crop, accuracy %', M.crop.acc, M.crop.baselineAcc, false], ['Cropland, avg miss pts', M.cropland.mae, M.cropland.baselineMae, true]];
   if (LM) G.push(['Leaf, accuracy %', +(LM.metrics.top1 * 100).toFixed(1), +(LM.metrics.baseline * 100).toFixed(1), false]);
   viz('Each model against a simple guess', 'Test results on data the model never saw · lime = model, grey = baseline', (W, H) => {
@@ -676,7 +675,7 @@ PAGES.home = async () => {
       <button class="limebtn dark">Open the field map</button></form>
       <div class="res" id="lres" aria-live="polite"><div class="eyebrow dark">Calculating…</div></div></section>
   </main>
-  <footer class="lfoot"><a class="brand" href="#home">${LOGO(26)}Fasalyn</a><span>VcoderZz · Aryan Verma, Aaryan Arora, Lohitha Deepti</span><a href="#models">Methodology</a></footer></div>`;
+  <footer class="lfoot"><a class="brand" href="#home">${LOGO(26)}Fasalyn</a><span>AI precision farming and crop advisory</span><a href="#models">Methodology</a></footer></div>`;
   const vid = view.querySelector('.vbg');
   if (vid && matchMedia('(prefers-reduced-motion: reduce)').matches) { vid.removeAttribute('autoplay'); vid.pause(); }
   else if (vid) vid.play().catch(() => {});

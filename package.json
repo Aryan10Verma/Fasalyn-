@@ -1,5 +1,5 @@
 {
-  "name": "vcoderzz-fasalyn",
+  "name": "fasalyn",
   "version": "1.0.0",
   "description": "Precision farming website: yield forecast, crop advisor, field check, backed by the team's trained models",
   "main": "server.js",

@@ -1,4 +1,4 @@
-// Fasalyn · VcoderZz precision farming: backend API + website. Zero dependencies, Node 18+.
+// Fasalyn · precision farming: backend API + website. Zero dependencies, Node 18+.
 //   node server.js        → http://localhost:3000
 // Secrets live in .env (never in the browser code):  GEMINI_API_KEY=...   SENSOR_TOKEN=...
 const http = require('http');

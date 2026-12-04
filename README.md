@@ -1,4 +1,4 @@
-# Fasalyn · VcoderZz precision farming
+# Fasalyn · precision farming
 
 Fasalyn ("fasal" = crop): a video home page that opens into a map-first workspace for the team's crop advisory models.
 An aerial farm photo sits behind every page (True colour), with an NDVI-style false-colour version of the same photo for the NDVI view; the analysis floats on top in one compact panel.
